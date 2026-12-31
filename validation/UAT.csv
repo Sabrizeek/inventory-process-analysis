@@ -1,0 +1,9 @@
+Test ID,Scenario,Test input,Expected outcome,Requirement,Story,Status,Actual result,Evidence,Tester,Date
+INV-UAT-01,Receive valid goods,"Known SKU, quantity 25",Receipt saved; available stock +25,INV-FR-01,INV-US-01,Not run,,,,
+INV-UAT-02,Block invalid receipt,Quantity -2,Validation error; no posting,INV-FR-02,INV-US-02,Not run,,,,
+INV-UAT-03,Prevent overselling,Issue exceeds on-hand balance,Transaction blocked; no negative quantity,INV-FR-03,Direct validation,Not run,,,,
+INV-UAT-04,Read updated balance,"Post receipt, refresh stock view",Displayed balance matches ledger,INV-FR-04,Direct validation,Not run,,,,
+INV-UAT-05,Low-stock threshold,Issue reduces stock to reorder level,SKU listed as low stock,INV-FR-05,INV-US-05,Not run,,,,
+INV-UAT-06,Supervisor adjustment,"Submit with reason, approve",Posting saved with approval details,INV-FR-06,INV-US-04,Not run,,,,
+INV-UAT-07,Review audit history,Find completed posting,"Actor, time and balance change visible",INV-FR-07,INV-US-06,Not run,,,,
+INV-UAT-08,Export summary,Search SKU and export report,Export reflects current on-hand figures,INV-FR-08,INV-US-03,Not run,,,,
